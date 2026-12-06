@@ -38,3 +38,24 @@
 - 앞선 연구 대화에서 도출한 12개 공통 원칙을 초기 기준으로 설정한다.
 - 위 링크는 조사 출발점이며, 이번 초기화 자체가 모든 원문을 재검증한 결과는 아니다.
 - 후속 일일 기록에는 신규 자료, 발행일, 출처, 핵심 요점, 채택/보류 판단, 지침 변경 및 검증 결과를 남긴다.
+
+### 일일 연구 — 2026-12-06 (KST)
+
+확인일: 2026-12-06. 첫 연구이므로 최신 검색(최근 30일)과 기존 핵심 자료의 재검증을 병행했다. 신규 발행과 이번에 처음 확인한 기존 자료를 구분한다.
+
+| 인물 | 확인 자료 및 발행일 | 핵심 내용 / 적용 판단 |
+|---|---|---|
+| Andrej Karpathy | [개인 블로그 목록](https://karpathy.bearblog.dev/blog/) | 목록 접근 확인. 최근 관련 신규 원문 및 X 게시글 직접 검증 미완료. 기존 원칙 유지. |
+| Boris Cherny | [Anthropic Claude Code Best Practices](https://www.anthropic.com/research/claude-code-best-practices), 2025-04-18, 2026-01-26 이전 안내 추가 | 공식 팀 자료는 최신 문서로 이전되었음을 명시. 개인 발언으로 귀속하지 않음. 향후 [현행 문서](https://code.claude.com/docs/en/best-practices) 우선. 신규 개인 글 미확인. |
+| Mitchell Hashimoto | [Writing](https://mitchellh.com/writing) | 목록 접근 확인. 신규 관련 본문과 날짜 검증 미완료. 보류. |
+| Ryan Lopopolo | [Harness Engineering](https://openai.com/index/harness-engineering/), 2026-02-11 | 기존 자료: 짧은 지침을 저장소 지식의 탐색 지도처럼 활용하고 런타임 관측 가능성을 제공. 기존 Context Minimalism/Enforcement와 중복되어 추가 규칙 없음. |
+| Simon Willison | [First run the tests](https://simonwillison.net/guides/agentic-engineering-patterns/first-run-the-tests/), [Red/green TDD](https://simonwillison.net/guides/agentic-engineering-patterns/red-green-tdd/), 발행일 미표기 | 기존 가이드 원문: 변경 전 테스트 실행 및 테스트의 실패를 확인한 뒤 구현. 채택: 기존 7번의 사후 검증 중심 문구를 기준 상태 및 Red/Green 검증으로 구체화. |
+| Peter Steinberger | [개인 블로그](https://steipete.me/), 목록의 최신 표시 글 2026-02-14 | 최신 표시 글은 OpenClaw 관련 소식. 새 일반 개발 지침으로 채택할 근거 없음. X 및 저장소 전체 변경 미검증. |
+| Dex Horthy | [HumanLayer is joining Factory](https://www.humanlayer.dev/blog/humanlayer-joins-factory), 2026-11-04 | 최근 조직 합류 발표. 자율 개선 소프트웨어 방향은 연구 대상이지만 구체적 공통 규칙을 도출하기에는 부족해 보류. |
+| Geoffrey Huntley | [개인 블로그](https://ghuntley.com/) | 목록에서 루프, backpressure, property-based testing 관련 발표 확인. 개별 원문 날짜 및 세부 주장 검증 미완료로 보류. |
+| Steve Yegge | [개인 사이트](https://yegge.ai/), 최근 목록 11-24, 11-11 (사이트 2026년) | 최근 팟캐스트 및 Software Factories 발표 목록 확인. Gas Town 후속 Gas City 소개 확인. 발표 본문 미검증으로 일반 지침 채택 보류. |
+| Addy Osmani | [Audit your Agent files](https://addyosmani.com/blog/audit-your-agent-files/), 2026-08-27 | 기존 자료: 모델 및 harness 변화로 지침 효용이 감소할 수 있어 정기 감사와 삭제 효과 평가를 권장. 채택: 10번에 대표 작업 비교 검증 및 재평가 추가. 인용 연구의 수치는 별도 원문 검증하지 않아 채택하지 않음. |
+
+**편집자 종합 및 적용:** 변경 전 테스트 결과와 Red/Green 실패 원인을 기록하면 기존 실패를 새 회귀와 구별하고 무효 테스트를 줄일 수 있다. 지침 변경도 대표 작업에서 동일 조건으로 비교하는 것이 바람직하다. 비용이 큰 전체 테스트나 모든 작업의 TDD를 강제하지 않으며, 필수 테스트 통과는 CI/검증 게이트로 강제할 대상이다. 기존 12개 원칙 유지. 실제 에이전트 성능 개선은 아직 실험하지 않았으므로 입증된 효과로 보고하지 않는다.
+
+**검증:** 두 지침 파일을 main에서 재조회하여 예상 본문 및 동일 blob SHA (01df8ed194590512ef9af7628a51d165ccdec4c6) 확인. 이번 연구는 X 직접 원문, 모든 공개 저장소의 최신 커밋 및 인터뷰 전문을 전수 검증하지 못했다. 신규 자료 없음으로 단정하지 않는다.
