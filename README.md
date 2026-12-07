@@ -59,3 +59,24 @@
 **편집자 종합 및 적용:** 변경 전 테스트 결과와 Red/Green 실패 원인을 기록하면 기존 실패를 새 회귀와 구별하고 무효 테스트를 줄일 수 있다. 지침 변경도 대표 작업에서 동일 조건으로 비교하는 것이 바람직하다. 비용이 큰 전체 테스트나 모든 작업의 TDD를 강제하지 않으며, 필수 테스트 통과는 CI/검증 게이트로 강제할 대상이다. 기존 12개 원칙 유지. 실제 에이전트 성능 개선은 아직 실험하지 않았으므로 입증된 효과로 보고하지 않는다.
 
 **검증:** 두 지침 파일을 main에서 재조회하여 예상 본문 및 동일 blob SHA (01df8ed194590512ef9af7628a51d165ccdec4c6) 확인. 이번 연구는 X 직접 원문, 모든 공개 저장소의 최신 커밋 및 인터뷰 전문을 전수 검증하지 못했다. 신규 자료 없음으로 단정하지 않는다.
+
+### 일일 연구 — 2026-12-07 (KST)
+
+확인일: 2026-12-07. 최근 30일 검색과 전일 미확인 자료의 보충 검증을 수행했다. 신규 발행이 아니라 기존 원문의 추가 확인을 통해 개선점을 도출했다.
+
+| 인물 | 확인 자료 및 판단 |
+|---|---|
+| Andrej Karpathy | [블로그 목록](https://karpathy.bearblog.dev/blog/), 최신 표시 2026-10-31 HackerTube. 신규 지침 근거 미확인. 유지. |
+| Boris Cherny | [Willison의 인용 기록](https://feeds.simonwillison.net/tags/agentic-engineering/), 2026-09-11: 품질 가드레일 강조. X 직접 원문 미검증, 기존 Enforcement와 중복. 보류. |
+| Mitchell Hashimoto | [Writing](https://mitchellh.com/writing), 최신 표시 2026-11-06 Libghostty 1.0. 목록 수준 확인, 신규 공통 지침 근거 미확인. |
+| Ryan Lopopolo | [Harness Engineering](https://openai.com/index/harness-engineering/), 2026-02-11. 전일 확인 자료. 별도 신규 원문 미확인. |
+| Simon Willison | [Agentic Engineering Patterns](https://feeds.simonwillison.net/guides/agentic-engineering-patterns/), 목록 및 소개(2026-02-23) 확인. 지속 개선 원칙은 기존 10번과 중복. 유지. |
+| Peter Steinberger | [블로그](https://steipete.me/), 최신 표시 2026-02-14. 신규 원문 미확인. |
+| Dex Horthy | 최근 검색에서 제3자 인터뷰 요약 및 저장소 변경 기록 발견. 직접 원문 검증 부족으로 채택 보류. |
+| Geoffrey Huntley | [nobody should type code by hand anymore. here's what's left.](https://ghuntley.com/agency/), 2026-10-13. 직접 작성한 인터뷰 요약에서 진단 라이브러리 우회 호출을 diff 검사로 차단하고 수정 방향을 에이전트에 전달한 사례 확인. 채택: Enforcement에 실행 가능한 실패 진단 추가. |
+| Steve Yegge | [개인 사이트](https://yegge.ai/), 최근 목록 11-24, 11-11, 11-03. 발표 전문 미검증으로 보류. |
+| Addy Osmani | 2026-11-09 제3자 요약에서 검증 인프라 관련 자료 발견. 직접 원문 미확인으로 신규 주장 채택 보류. |
+
+**편집자 종합:** 기존 Enforcement는 기계적 강제를 요구하지만 실패 시 에이전트에 어떤 정보를 제공할지 명시하지 않았다. 반복 위반을 판별 가능한 검사로 전환하고 실패 메시지에 위치와 수정 방향을 제공하도록 한 문장 추가했다. 예: 아키텍처 경계 위반 시 파일·행·허용된 호출 경로를 출력하는 CI 검사. Huntley의 권한 확대, 직접 main 푸시, 주기적 지침 전면 삭제는 일반화하지 않는다. 기존 권한 및 검증 정책 유지. 효과에 대한 자체 벤치마크는 미수행.
+
+**검증:** 두 지침 파일을 기본 브랜치에서 재조회하여 예상 내용과 동일 blob SHA (e623e1ac682d7c16e0932b80ec542bf735e9b446) 확인. X 직접 원문, 공개 저장소 커밋 전수 조사, 인터뷰 전문 검증은 미완료. 신규 자료가 없다고 단정하지 않는다.
