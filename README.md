@@ -102,3 +102,17 @@
 **결정:** 기존 12개 원칙과 Enforcement 유지. 새 규칙을 정당화할 만큼 독립적인 근거를 확보하지 못했다. Hooks/CI/권한의 강제 정책도 변경하지 않는다. 지침의 실제 효과 벤치마크는 미수행.
 
 **변경 전 검증:** 두 지침의 내용 및 blob SHA 일치 (b2553e4273d38771c451d05727e4e1141772c3cd). README 기존 본문을 보존하고 이 기록만 추가한다.
+
+### 일일 연구 — 2026-12-11 (KST)
+
+확인일: 2026-12-11. 최근 30일 그룹 검색 및 Willison의 기존 가이드 추가 분석을 수행했다.
+
+- Simon Willison: [Linear walkthroughs](https://simonwillison.net/guides/agentic-engineering-patterns/linear-walkthroughs/) (개별 발행일 미표기; 가이드 소개 2026-02-23), [변경 이력](https://simonwillison.net/guides/agentic-engineering-patterns/linear-walkthroughs/changes/)에는 변경 기록 없음. 작성자는 에이전트가 실제 소스에서 명령으로 추출한 코드와 설명을 결합하여 코드 이해를 돕는 사례를 제시한다. 편집자 적용: 복잡한 변경의 리뷰에서 파일·함수·실제 호출 경로를 근거로 설명하고 필요한 경우 재현 가능한 명령 출력을 첨부한다. 기존 Think Before Coding, Evidence-Based Completion 및 독립 리뷰와 중복되므로 신규 공통 규칙은 보류한다. Showboat 도입은 선택 사항이며 강제하지 않는다.
+- Dex Horthy: [X 게시글 수집 페이지](https://thetokendepartment.com/agentic-engineering-on-x/)에 2026-12-08 게시물로 표시된 내용은 테스트 환경, 결정적 검사, canary 및 feature flag를 활용한 평가를 제안한다. X 원문 직접 확인 불가, 날짜는 수집 페이지 기준. 기존 Verification Loop/Enforcement와 중복되고 운영 실험에는 별도 권한과 안전 조건이 필요하므로 채택 보류.
+- Karpathy: [2026-03-20 인터뷰 자동 전사](https://content.delphi.co/karpathy/skill-issue-andrej-karpathy-on-code-b2a262651c1f)에서 실행 루프 및 지침 최적화 관련 내용 확인. 원본 영상 전문 미검증, 기존 Compound Learning과 중복되어 보류.
+- Lopopolo: [Google Cloud 공식 요약](https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-agent-harnesses-shifting-left-and-autonomous-coding) (2026-09-25) 재검색 결과는 12월 9일 채택 자료와 동일하다.
+- Cherny, Hashimoto, Steinberger, Huntley, Yegge, Osmani: 그룹 검색에서 개별 신규 원문을 확보하지 못했다. 신규 자료 부재를 단정하지 않는다.
+
+**결정:** 12개 원칙 및 Enforcement 유지. 신규 규칙을 정당화할 독립적인 근거가 부족하다. X 직접 열람, 개별 최신 목록 및 공개 저장소 커밋 전수 조사, 인터뷰 전문, 지침 효과 벤치마크는 미완료. Hooks/CI/권한 정책 변경 없음.
+
+**변경 전 검증:** 두 지침의 내용 및 blob SHA 일치 (b2553e4273d38771c451d05727e4e1141772c3cd). README 기존 본문을 보존하고 오늘 기록만 추가한다.
