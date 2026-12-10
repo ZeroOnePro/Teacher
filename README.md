@@ -90,3 +90,15 @@
 **조사 범위:** Karpathy, Cherny, Hashimoto, Willison, Steinberger, Horthy, Huntley, Yegge, Osmani에 대해서도 최근 30일 그룹 검색을 요청했으나 이번 반환 결과에서 개별 신규 원문을 확인하지 못했다. X 직접 열람, 개인 블로그 개별 최신 목록, 공개 저장소 커밋 및 인터뷰 전문 전수 검증은 미완료. 신규 자료 부재로 단정하지 않으며 해당 인물 관련 지침 변경은 보류한다. 12월 8일 연구 로그가 원격에 없음을 확인했으며 오늘 재검증한 근거만 오늘 날짜로 기록한다.
 
 **검증:** 두 지침의 원격 재조회 결과 예상 본문과 일치, 동일 blob SHA b2553e4273d38771c451d05727e4e1141772c3cd. README 기존 기록 보존.
+
+### 일일 연구 — 2026-12-10 (KST)
+
+확인일: 2026-12-10. 최근 30일 검색을 요청했으나 반환된 자료는 주로 기존 글이었다. 신규 발행으로 분류하지 않는다.
+
+- Addy Osmani: [Stop Using /init for AGENTS.md](https://addyosmani.com/blog/agents-md/) (2026-02-23), [Audit your Agent files](https://addyosmani.com/blog/audit-your-agent-files/) (2026-08-27). 작성자는 코드 탐색으로 쉽게 얻을 수 있는 정보를 지침에 중복 기재하지 말고 비자명한 도구 사용법과 제약을 우선하라고 제안한다. 편집자 판단: 기존 Context Minimalism 및 Compound Learning과 상당 부분 중복된다. 프로젝트별 지침 감사 시 적용하되 공통 규칙 추가는 보류한다. 논문 원문 및 정량 효과는 별도 검증하지 않았다.
+- Addy Osmani: [Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/) (2026-09-14). 작성자는 레거시 시스템의 실제 제약이 저장소 밖에도 존재할 수 있으며 변경 전 이를 파악하고 호환성을 검증해야 한다고 설명한다. 편집자 판단: Spec First 및 Verification Loop의 기존 호환성·기준 테스트 원칙으로 적용 가능하므로 신규 규칙은 보류한다. 예: 외부 서비스 계약과 운영 설정을 확인하고 관련 회귀 테스트를 수행한다.
+- Karpathy, Cherny, Hashimoto, Lopopolo, Willison, Steinberger, Horthy, Huntley, Yegge: 최근 검색 요청에서 개별 신규 원문을 검증하지 못했다. 자료 부재를 단정하지 않는다. X 직접 열람, 개인별 최신 목록, GitHub 커밋 및 인터뷰 전문 전수 조사는 미완료다.
+
+**결정:** 기존 12개 원칙과 Enforcement 유지. 새 규칙을 정당화할 만큼 독립적인 근거를 확보하지 못했다. Hooks/CI/권한의 강제 정책도 변경하지 않는다. 지침의 실제 효과 벤치마크는 미수행.
+
+**변경 전 검증:** 두 지침의 내용 및 blob SHA 일치 (b2553e4273d38771c451d05727e4e1141772c3cd). README 기존 본문을 보존하고 이 기록만 추가한다.
