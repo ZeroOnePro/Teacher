@@ -116,3 +116,19 @@
 **결정:** 12개 원칙 및 Enforcement 유지. 신규 규칙을 정당화할 독립적인 근거가 부족하다. X 직접 열람, 개별 최신 목록 및 공개 저장소 커밋 전수 조사, 인터뷰 전문, 지침 효과 벤치마크는 미완료. Hooks/CI/권한 정책 변경 없음.
 
 **변경 전 검증:** 두 지침의 내용 및 blob SHA 일치 (b2553e4273d38771c451d05727e4e1141772c3cd). README 기존 본문을 보존하고 오늘 기록만 추가한다.
+
+### 일일 연구 — 2026-12-12 (KST)
+
+확인일: 2026-12-12. 최근 30일 검색과 개인 사이트 목록 및 기존 미분석 자료의 보충 조사를 수행했다.
+
+- Simon Willison: [External sandboxes for coding agents](https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/) (2026-11-17). 작성자 본인의 공개 설명에서 에이전트와 코드 실행 환경을 분리하고, 실행 환경의 네트워크 목적지를 제한하며, 비밀정보를 에이전트에 직접 전달하지 않는 프록시 방식을 소개한다. 편집자 적용: 신뢰할 수 없는 코드 실행은 격리하고 네트워크 및 자격증명 접근은 실행기 외부의 정책으로 제어한다. 기존 Controlled Autonomy 및 Enforcement의 구체적 구현 사례로 채택하되 공통 문구는 유지한다. 특정 샌드박스 제품의 도입이나 안전성 보장은 하지 않는다. [12월 아카이브](https://simonwillison.net/2026/dec/)의 12월 4일 뉴스레터는 후원자 전용이므로 전문 미검증.
+- Mitchell Hashimoto: [A Terminal Protocol for Program Status (OSC 7501)](https://mitchellh.com/writing/program-status-osc7501) (2026-10-06). 프로그램이 작업 중, 사용자 입력 대기, 완료, 실패 등의 상태와 이유를 터미널에 명시적으로 전달하는 프로토콜 제안. 편집자 적용: Harness의 상태 표시는 추측이 아닌 실행기의 명시적 상태 이벤트를 기반으로 하고, 차단 사유를 구분한다. 기존 Evidence-Based Completion 및 Controlled Autonomy를 구현하는 프로젝트별 설계 후보로 보류한다. 프로토콜 호환성 및 실제 구현은 미검증. [글 목록](https://mitchellh.com/writing)의 최신 표시 글은 11월 6일 Libghostty 1.0.
+- Addy Osmani: [Agentic Code Review](https://addyosmani.com/blog/agentic-code-review/) (2026-06-15). 작성자는 코드 생성 속도가 증가할수록 결과를 신뢰할 수 있는지 판단하는 리뷰의 중요성이 커지며 프로젝트 위험에 따라 접근이 달라진다고 설명한다. 편집자 적용: 영향 범위와 위험에 따라 독립 리뷰 및 검증 깊이를 조절한다. 기존 Goal-Driven Execution 및 Parallel Isolation과 중복되어 신규 규칙 보류. [개인 블로그 목록](https://addyosmani.com/blog/) 최신 표시 글은 9월 14일이며 Substack 최신 글은 미검증.
+- Peter Steinberger: [글 목록](https://steipete.me/posts) 최신 표시 2026-02-14, 기존 기록과 동일.
+- Steve Yegge: [Gas Town 소개](https://www.yegge.ai/gastown) (발행일 미표기). 작성자 사이트에서 Gas City로의 전환을 설명한다. 프로젝트 소개이며 성능 및 확장성 주장을 독립 검증하지 않아 공통 규칙 채택 보류.
+- Geoffrey Huntley: [기존 인터뷰 요약](https://ghuntley.com/agency/) (2026-10-13) 재검색, 12월 7일 반영 내용과 중복.
+- Andrej Karpathy: 3월 20일 인터뷰 자동 전사 재검색, 기존 기록과 중복. Boris Cherny: Willison의 9월 11일 인용 기록 재검색, X 원문 미검증. Ryan Lopopolo: 그룹 검색에서 신규 원문 미확인. Dex Horthy: 12월 2일 X 게시물의 제3자 수집 기록만 확인, 원문 미검증 및 일반 지침 근거 부족.
+
+**결정:** 기존 12개 원칙과 Enforcement 유지. 오늘 확인한 자료는 실행 환경 설계의 참고 사례로 유용하나 신규 공통 규칙을 추가할 필요는 확인되지 않았다. 외부 코드 실행, 네트워크 및 자격증명 제약은 프롬프트가 아닌 Sandbox/권한/검증 게이트에서 강제할 대상이다. X 직접 열람, 공개 저장소 커밋 전수 조사, 인터뷰 전문, 지침 효과 벤치마크는 미완료이며 신규 자료 부재를 단정하지 않는다.
+
+**변경 전 검증:** 두 지침 내용 일치 및 blob SHA b2553e4273d38771c451d05727e4e1141772c3cd. 기존 README를 보존하고 오늘 기록만 추가한다.
