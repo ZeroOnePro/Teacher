@@ -165,3 +165,13 @@
 확인일: 2026-12-16. Addy Osmani의 [Agentic Code Quality](https://addyosmani.com/blog/agentic-code-quality/) (2026-08-08)를 재검토했다. 새 발행이 아니라 미반영 기존 자료다. 작성자는 단위 테스트 외에 인수 테스트, 변이 테스트, 복잡도 검사 같은 서로 다른 검사를 두고 각각 다른 품질 문제를 확인한다고 설명한다. **편집자 적용:** 자동화 검증기에는 ‘수동으로 저장한 결과’, ‘중복 저장’, ‘다른 날짜 데이터’를 일부러 넣는다. 정상 표본만 통과하는 테스트는 완료 판정의 신뢰성을 보여주지 못한다. 기존 증거 기반 완료 및 위험도 기반 검토의 구체적 사례로 기록하고 별도 공통 규칙은 보류한다.
 
 Karpathy·Cherny·Lopopolo·Willison·Steinberger·Huntley·Yegge에 대해서는 검색 가능 범위에서 이번 공백 기간에 채택할 별도 새 원문을 확인하지 못했다. X 비공개·미색인 글, 유료 글 전문, 모든 PR·커밋을 전수 확인한 것은 아니다. 12월 14일 예약 실패 이후 15·16일 실행 기록은 없으며, 과거 예약 성공으로 소급 표기하지 않았다. 두 지침 파일은 변경하지 않았다.
+
+### 일일 연구 — 2026-12-23 (KST)
+
+확인일: 2026-12-23. 12월 17일~22일 예약 실행은 저장소 쓰기 권한이 연결되지 않아 기록하지 못했다. 그 기간 자료는 이번 회차에서 함께 확인했고, 실행되지 않은 날을 소급 기록하지 않는다.
+
+- Geoffrey Huntley: [automatically verifying software via loops of agony](https://ghuntley.com/agony/) (2026-12-14). 작성자는 AI가 만든 소프트웨어 검증에 형식 기법을 바로 들이기보다, 코드베이스에서 성질(property) 목록을 뽑아 속성 기반 테스트로 반례를 찾고, 에이전트들이 기존 소프트웨어에 시계·디스크·네트워크·CPU·메모리 장애를 주입해 반례를 찾되 수정하지 말고 보고서를 쓰게 하라고 설명한다. 형식 기법 열풍에는 경험자가 드물다며 주의를 당부한다. **편집자 판단: 참고로 채택.** 증명이 없다는 것보다 반례를 찾았다는 사실이 더 강한 신호라는 점, 장애 주입 에이전트와 수정 주체를 분리하는 점은 기존 Verification Loop 및 증거 기반 완료와 겹친다. 특정 라이브러리·플랫폼의 효과는 검증하지 않았고 공통 규칙은 추가하지 않는다.
+- Simon Willison: [Claude 5.6 Sonnet and Opus](https://simonwillison.net/2026/Dec/21/claude-5-6/) (2026-12-21). 작성자는 Opus 5.6이 최대 추론 설정에서 약 50분 동안 코드만으로 애니메이션을 만들고, 오디오를 들을 수 없자 소리 파일을 이미지로 렌더링해 시각 입력으로 음량을 스스로 확인했다고 적는다. **편집자 판단: 참고.** 직접 관찰할 수 없는 결과를 다른 형태로 바꿔 자체 검증한 사례로, 기존 Verification Loop의 사례에 해당한다. 창작 과제 한 건의 관찰이라 소프트웨어 개발 일반에 대한 근거로 쓰지 않는다. 같은 기간 나머지 글은 Datasette 연재·릴리스·인용이며 공통 지침과 관련된 새 주장은 확인하지 못했다.
+- Mitchell Hashimoto: [글 목록](https://mitchellh.com/writing) 최신 표시 11월 6일, 기존 기록과 동일. Andrej Karpathy: [블로그 피드](https://karpathy.bearblog.dev/feed/) 최신 10월 31일, 공통 지침 관련 새 글 없음. Peter Steinberger: [글 목록](https://steipete.me/posts) 최신 2월 14일. Addy Osmani: [블로그 목록](https://addyosmani.com/blog/) 최신 9월 14일. Steve Yegge: [사이트](https://www.yegge.ai/) 최신 표시 11월 24일. Dex Horthy: HumanLayer의 Factory 합류 글은 12월 6일 항목에 이미 기록됨. Boris Cherny·Ryan Lopopolo: 검색에서 12월 신규 원문을 확인하지 못했다. X 직접 열람, 유료·비색인 글, 저장소 커밋 전수 조사는 하지 않았으므로 신규 자료 부재를 단정하지 않는다.
+
+**결정:** 기존 공통 원칙과 Enforcement 유지. 두 지침 파일은 변경하지 않았다(내용 일치, blob SHA b2553e4273d38771c451d05727e4e1141772c3cd).
